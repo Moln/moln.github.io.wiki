@@ -16,7 +16,7 @@ Host: localhost
 Content-Type: application/x-www-form-urlencoded
 Accept: application/json
 
-test=test+content
+test=test+content&arr[a]=vala&arr[b]=valb&arr[c][]=a&arr[c][]=b
 
 HTTP/1.1 200 OK
 Content-Type: application/json
@@ -35,7 +35,7 @@ Host: localhost
 Content-Type: application/json
 Accept: application/json
 
-{"test":"test content"}
+{"test":"test content","arr":{"a":"vala","b":"valb","c":["a","b"]}}
 
 HTTP/1.1 200 OK
 Content-Type: application/json
