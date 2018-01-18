@@ -1,5 +1,5 @@
 在对象中如果存在匿名函数, 当对象被销毁时, 匿名函数不会被自动回收.
-需要自行手动调用 `gc_collect_cycles()`
+需要自行手动调用 `gc_collect_cycles()` 执行强制回收.
 
 ```php
 class a {
