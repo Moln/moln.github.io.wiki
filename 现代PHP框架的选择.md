@@ -62,9 +62,20 @@ PHP 框架很多，本次先拿非编译的框架对比:
 | PSR-15            |        | ✓               |         |         | ⚪    |     | ⚪      |       |
 | 容器/依赖注入      | ✓      | ✓               | ✓      | ✓       | ✓    |     |         | ✓     | 
 
-### TODO 并发性能
+### 并发性能
+
+##### 硬件信息
+
+- **Cpu:** Intel(R) Xeon(R) CPU E3-1270 V2 @ 3.50GHz 
+- **Memory:** 16GB 
+
+##### 软件
+
+- nginx/1.10.3 (Ubuntu)
+- PHP 7.2.5-1+ubuntu16.04.1+deb.sury.org+1 (cli) (built: May  5 2018 04:59:13) ( NTS )
 
 > Composer 安装参数 `composer update -o --no-dev`
+> 
 > 以下皆为生产环境配置, php 开启 opcache 扩展
 
 | Frameworks      | 内存使用<br>_(在Action中输出内存使用)_ | `webbench -c 100 -t 10` |
